@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1793610879928",
+    "name": "Egg",
+    "quantity": 100,
+    "calories": 155,
+    "protein": 13,
+    "carbs": 1.1,
+    "fat": 11,
+    "date": "2/11/2026"
+  },
+  {
+    "id": "1793634840966",
+    "name": "Rice",
+    "quantity": 200,
+    "calories": 260,
+    "protein": 5.4,
+    "carbs": 56,
+    "fat": 0.6,
+    "date": "2/11/2026"
+  },
+  {
+    "id": "1793697658197",
+    "name": "Rice",
+    "quantity": 1000,
+    "calories": 1300,
+    "protein": 27,
+    "carbs": 280,
+    "fat": 3,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793697719617",
+    "name": "Egg",
+    "quantity": 1000,
+    "calories": 1550,
+    "protein": 130,
+    "carbs": 11,
+    "fat": 110,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793697785282",
+    "name": "Rice",
+    "quantity": 2000,
+    "calories": 2600,
+    "protein": 54,
+    "carbs": 560,
+    "fat": 6,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793697871145",
+    "name": "Rice",
+    "quantity": 1000,
+    "calories": 1300,
+    "protein": 27,
+    "carbs": 280,
+    "fat": 3,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793697888718",
+    "name": "Egg",
+    "quantity": 100,
+    "calories": 155,
+    "protein": 13,
+    "carbs": 1.1,
+    "fat": 11,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793697910725",
+    "name": "Rice",
+    "quantity": 10000,
+    "calories": 13000,
+    "protein": 270,
+    "carbs": 2800,
+    "fat": 30,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1793706972598",
+    "name": "Rice",
+    "quantity": 10000,
+    "calories": 13000,
+    "protein": 270,
+    "carbs": 2800,
+    "fat": 30,
+    "date": "3/11/2026"
+  },
+  {
+    "id": "1795842684310",
+    "name": "Rice",
+    "quantity": 100,
+    "calories": 130,
+    "protein": 2.7,
+    "carbs": 28,
+    "fat": 0.3,
+    "date": "28/11/2026"
+  }
+]

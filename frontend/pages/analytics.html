@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics - NutriTrack</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <h2>NutriTrack</h2>
+
+        <nav>
+            <a href="../index.html">Dashboard</a>
+            <a href="add-food.html">Add Food</a>
+            <a href="scan-food.html">Scan Food</a>
+            <a href="history.html">History</a>
+            <a href="analytics.html">Analytics</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h1>Nutrition Analytics</h1>
+            <p>Track your daily nutrition progress.</p>
+        </section>
+
+
+        <!-- Today's Summary -->
+        <section class="analytics-summary">
+
+            <div class="analytics-card">
+                <h3>Today's Calories</h3>
+                <h2 id="todayCalories">0 kcal</h2>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Today's Protein</h3>
+                <h2 id="todayProtein">0 g</h2>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Today's Carbs</h3>
+                <h2 id="todayCarbs">0 g</h2>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Today's Fat</h3>
+                <h2 id="todayFat">0 g</h2>
+            </div>
+
+        </section>
+
+
+        <!-- Weekly Calories -->
+        <section class="chart-card">
+
+            <h2>Weekly Calorie Report</h2>
+
+            <div class="chart" id="weeklyChart">
+                <!-- Weekly chart will appear here -->
+            </div>
+
+        </section>
+
+
+        <!-- Weekly Nutrition -->
+        <section class="chart-card">
+
+            <h2>Weekly Nutrition Summary</h2>
+
+            <div id="weeklyNutrition">
+                <!-- Weekly nutrition data will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Analytics JavaScript -->
+    <script src="../js/analytics.js"></script>
+
+</body>
+</html>

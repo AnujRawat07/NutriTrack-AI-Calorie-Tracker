@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Calorie Tracker - NutriTrack</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <h2>NutriTrack</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="pages/add-food.html">Add Food</a>
+            <a href="pages/scan-food.html">Scan Food</a>
+            <a href="pages/history.html">History</a>
+            <a href="pages/analytics.html">Analytics</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h1>Track Your Nutrition</h1>
+            <p>Eat smart. Stay healthy.</p>
+        </section>
+
+
+        <!-- Calories Section -->
+        <section class="calorie-card">
+
+            <h3>Calories Consumed</h3>
+
+            <h1>
+                <span id="totalCalories">0</span>
+                <span>/ 2,000 kcal</span>
+            </h1>
+
+            <div class="progress">
+                <div class="progress-fill" id="calorieProgress"></div>
+            </div>
+
+            <p id="remainingCalories">
+                2,000 kcal remaining
+            </p>
+
+        </section>
+
+
+        <!-- Macronutrients Section -->
+        <section class="macro-section">
+
+            <h2>Macronutrients</h2>
+
+            <div class="macro-grid">
+
+                <!-- Protein -->
+                <div class="macro-card">
+                    <h3>Protein</h3>
+                    <h2>
+                        <span id="totalProtein">0</span>g
+                    </h2>
+                    <p>Target: 120g</p>
+                </div>
+
+                <!-- Carbs -->
+                <div class="macro-card">
+                    <h3>Carbs</h3>
+                    <h2>
+                        <span id="totalCarbs">0</span>g
+                    </h2>
+                    <p>Target: 200g</p>
+                </div>
+
+                <!-- Fat -->
+                <div class="macro-card">
+                    <h3>Fat</h3>
+                    <h2>
+                        <span id="totalFat">0</span>g
+                    </h2>
+                    <p>Target: 65g</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quick Actions -->
+        <section class="actions">
+
+            <h2>Quick Actions</h2>
+
+            <a href="pages/add-food.html">
+                <button type="button">Add Food</button>
+            </a>
+
+            <a href="pages/scan-food.html">
+                <button type="button">Scan Food</button>
+            </a>
+
+            <a href="pages/history.html">
+                <button type="button">View History</button>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Dashboard JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>

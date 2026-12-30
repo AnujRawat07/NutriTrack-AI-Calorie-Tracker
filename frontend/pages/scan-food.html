@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scan Food - NutriTrack</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2>NutriTrack</h2>
+
+        <nav>
+            <a href="../index.html">Dashboard</a>
+            <a href="add-food.html">Add Food</a>
+            <a href="scan-food.html">Scan Food</a>
+            <a href="history.html">History</a>
+            <a href="analytics.html">Analytics</a>
+        </nav>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h1>Scan Your Food</h1>
+            <p>Upload a meal photo to analyze its nutrition.</p>
+        </section>
+
+
+        <!-- Upload Section -->
+        <section class="scan-card">
+
+            <h2>Upload Food Image</h2>
+
+            <label for="foodImage" class="upload-area">
+
+                <span>📷</span>
+
+                <h3>Choose Food Image</h3>
+
+                <p>Click here to upload your meal photo</p>
+
+                <small>Supported formats: JPG, PNG, WEBP</small>
+
+            </label>
+
+            <input
+                type="file"
+                id="foodImage"
+                accept="image/jpeg,image/png,image/webp"
+                hidden
+            >
+
+
+            <!-- Image Preview -->
+            <div class="preview-container" id="previewContainer">
+
+                <img id="imagePreview" alt="Food Preview">
+
+                <button type="button" id="removeImageBtn">
+                    Remove Image
+                </button>
+
+            </div>
+
+
+            <!-- Analyze Button -->
+            <button type="button" id="scanBtn" disabled>
+                Analyze Food
+            </button>
+
+            <p id="scanMessage"></p>
+
+        </section>
+
+
+        <!-- Analysis Result -->
+        <section class="scan-result" id="scanResult" hidden>
+
+            <h2>Nutrition Analysis</h2>
+
+            <h3 id="detectedFood">Detected Food</h3>
+
+            <div class="macro-grid">
+
+                <div class="macro-card">
+                    <h3>Calories</h3>
+                    <h2 id="scanCalories">0 kcal</h2>
+                </div>
+
+                <div class="macro-card">
+                    <h3>Protein</h3>
+                    <h2 id="scanProtein">0 g</h2>
+                </div>
+
+                <div class="macro-card">
+                    <h3>Carbs</h3>
+                    <h2 id="scanCarbs">0 g</h2>
+                </div>
+
+                <div class="macro-card">
+                    <h3>Fat</h3>
+                    <h2 id="scanFat">0 g</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/scan.js"></script>
+
+</body>
+</html>
